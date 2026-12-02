@@ -1,0 +1,12 @@
+sample,condition,time,replicate
+0h rep 1,normoxia,0.0,rep1
+0h rep 2,normoxia,0.0,rep2
+0h rep 3,normoxia,0.0,rep3
+8h rep 1,hypoxia,8.0,rep1
+8h rep 2,hypoxia,8.0,rep2
+8h rep 3,hypoxia,8.0,rep3
+24h rep 1,hypoxia,24.0,rep1
+24h rep 2,hypoxia,24.0,rep2
+24h rep 3,hypoxia,24.0,rep3
+48h rep 1,hypoxia,48.0,rep1
+48h rep 2,hypoxia,48.0,rep2
