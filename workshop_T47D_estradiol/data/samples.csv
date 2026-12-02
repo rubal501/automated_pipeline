@@ -1,0 +1,9 @@
+sample,condition,time,replicate
+T47D_0hr_rep1,vehicle,0.0,rep1
+T47D_0hr_rep2,vehicle,0.0,rep2
+T47D_2hr_rep1,estradiol,2.0,rep1
+T47D_2hr_rep2,estradiol,2.0,rep2
+T47D_4hr_rep1,estradiol,4.0,rep1
+T47D_4hr_rep2,estradiol,4.0,rep2
+T47D_8hr_rep1,estradiol,8.0,rep1
+T47D_8hr_rep2,estradiol,8.0,rep2
